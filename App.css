@@ -1,0 +1,11 @@
+.completed{
+  text-decoration: line-through;
+}
+.App{
+  text-align: center;
+}
+li{
+  list-style: none;
+  display:flex;
+  justify-content:space-between;
+}
